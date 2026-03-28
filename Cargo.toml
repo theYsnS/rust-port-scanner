@@ -1,0 +1,13 @@
+[package]
+name = "portscan"
+version = "1.0.0"
+edition = "2021"
+authors = ["Yasin Sarigul"]
+description = "Fast async TCP port scanner"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+clap = { version = "4.4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+colored = "2.1"
